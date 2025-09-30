@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fitness Circle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Fitness Circle</h1>
+    <div class="points">
+      <span id="pointsTotal">0</span> pts
+    </div>
+  </header>
+
+  <main class="container">
+    <aside class="sidebar">
+      <h2>Circles</h2>
+      <div id="circleList" class="circle-list"></div>
+      <button id="resetBtn" class="ghost">Reset Demo Data</button>
+    </aside>
+
+    <section class="content">
+      <div id="currentCircleHeader" class="circle-header">
+        <h2>Select a circle →</h2>
+      </div>
+
+      <div id="milestones" class="milestones"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <small>MVP • Data stored locally in your browser</small>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
